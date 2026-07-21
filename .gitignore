@@ -15,6 +15,9 @@ venv/
 # Runtime data (call-outs are server-specific, not tracked)
 data/
 
+# Local notes (may contain real member handles)
+TODO.md
+
 # Logs
 *.log
 logs/
